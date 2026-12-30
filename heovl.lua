@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/RenjiYuusei/javhdz/refs/heads/main/heovl.lua"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=kasumi"))()
